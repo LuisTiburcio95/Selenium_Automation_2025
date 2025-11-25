@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Smoke Suite" parallel="none">
+    <test name="Functional Tests">
+        <classes>
+            <class name="Day14_111825.T1_Bing_ReusableAnnotations" />
+            <class name="Day14_111825.T2_Mlcalc_ReusableAnnotations"></class>
+        </classes>
+    </test>
+</suite>
